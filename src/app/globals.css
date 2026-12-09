@@ -1,0 +1,62 @@
+@import "tailwindcss";
+
+:root {
+  --bg-canvas: #FDF5EE;
+  --surface-card: #FFFFFF;
+  --brand-orange: #FF5200;
+  --brand-blue: #0050FF;
+  --accent-cyan: #A4FFFD;
+  --tint-peach: #FAD2BB;
+  --tint-mint: #DDF6E8;
+  --tint-sky: #E0F2FE;
+  --tint-saffron: #FEF3C7;
+  --stove-bg: #121214;
+  --stove-surface: #1E1E22;
+  --text-primary: #18181B;
+  --text-muted: #64748B;
+}
+
+html,
+body {
+  background-color: #FDF5EE;
+  color: #18181B;
+  font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  -webkit-tap-highlight-color: transparent;
+  overscroll-behavior-y: contain;
+}
+
+.font-serif-editorial {
+  font-family: "Playfair Display", Georgia, serif;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Custom Range Slider for Serving Scaler */
+input[type="range"].tadka-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 6px;
+  border-radius: 9999px;
+  outline: none;
+}
+input[type="range"].tadka-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 22px;
+  height: 22px;
+  border-radius: 9999px;
+  background: #FF5200;
+  border: 3px solid #FFFFFF;
+  box-shadow: 0 2px 8px rgba(255, 82, 0, 0.4);
+  cursor: pointer;
+}

@@ -1,0 +1,12 @@
+node_modules
+.next
+video_output
+scripts
+scratch
+tokens.json
+.tadka-sessions.json
+.swiggy-pkce.json
+.env.local
+/*.png
+/*.md
+gen-lang-client-*.json

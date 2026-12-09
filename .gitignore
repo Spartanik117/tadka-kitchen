@@ -1,0 +1,27 @@
+# Dependencies & Build
+node_modules/
+.next/
+out/
+.vercel/
+*.tsbuildinfo
+
+# Environment & Secrets (NEVER commit)
+.env
+.env.*
+!.env.local.example
+gen-lang-client-*.json
+tokens.json
+.tadka-sessions.json
+.swiggy-pkce.json
+mcp.json
+
+# Scratch, Raw Media & Temp Artifacts
+scratch/
+video_output/
+Gemini_Generated_Image*.png
+"# Antigravity Master Directive_ Project ChefCart.md"
+WHATSAPP_BOT_BUILD_GUIDE.md
+VERCEL_NEON_VERTEX_BOOTSTRAP.md
+chefcart_summary.md
+.DS_Store
+Thumbs.db
